@@ -99,6 +99,7 @@ details p{padding:0 0 20px;max-width:38em}
 .tel{font-weight:700;white-space:nowrap;display:inline-block;padding:8px 0}
 .call{margin-top:36px!important;font-size:20px}.call .tel{color:var(--gold);font-size:26px}
 .where .tel{font-size:22px;color:var(--gold)}
+.mail{display:inline-block;padding:8px 0;overflow-wrap:anywhere}
 footer{background:var(--deep);color:var(--cream);padding:56px var(--gut);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
 footer>div{display:flex;align-items:center;gap:18px}footer img{border-radius:50%}
 
