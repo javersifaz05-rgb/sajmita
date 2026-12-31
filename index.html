@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>সাজমিতা</title>
+<meta name="claude:search" content="Sajmita, an online jewellery shop page in Bangla from Dhaka. Visitors browse necklace sets, crystal chokers and bangles in real photos, switch colours, match jewellery to a saree colour, build a wish list and send it to the shop on Messenger. Maroon, gold and cream, with large photographs.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="হার, দুল, টিকলির কমপ্লিট সেট, ক্রিস্টাল চোকার আর চুড়ি। আসল ছবি দেখে পছন্দ করুন, মেসেঞ্জারে অর্ডার করুন। ঢাকা, বাংলাদেশ।">
+<meta name="theme-color" content="#4a122c">
+<meta property="og:title" content="সাজমিতা - আপনার সাজের বন্ধু">
+<meta property="og:description" content="কমপ্লিট সেট, চোকার আর চুড়ি। আসল ছবি দেখে পছন্দ করুন।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://javersifaz05-rgb.github.io/sajmita/">
+<meta property="og:image" content="https://javersifaz05-rgb.github.io/sajmita/img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#collection">সরাসরি গয়না দেখুন</a>
+
+<header>
+  <a class="logo" href="#top"><img src="img/icon.png" alt="" width="44" height="44"><span>সাজমিতা</span></a>
+  <nav>
+    <a href="#collection">গয়না</a>
+    <a href="#match">শাড়ির সাথে মিলান</a>
+    <a href="#order">অর্ডার</a>
+    <a href="#faq">প্রশ্ন</a>
+  </nav>
+  <button id="open" class="gold">পছন্দের লিস্ট <b id="count">০</b></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div>
+    <h1>শাড়ি তো আছেই, বাকি সাজটা এখানে</h1>
+    <p>হার, দুল, টিকলি, চোকার আর চুড়ি। রঙ মিলিয়ে বেছে নিন, তারপর মেসেঞ্জারে জানিয়ে দিন কোনটা চাই।</p>
+    <p class="btns"><a class="gold" href="#collection">গয়না দেখুন</a><a class="line" href="#match">শাড়ির রঙ দিয়ে খুঁজুন</a></p>
+    <small>মডেলের ছবিটি AI দিয়ে বানানো। প্রতিটি গয়নার আসল ছবি নিচে আছে।</small>
+  </div>
+  <picture><source media="(max-width:760px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="মেরুন শাড়ির সাথে লাল পাথরের সেট আর রঙিন চুড়ি পরা মডেল" width="1500" height="1876" fetchpriority="high"></picture>
+</section>
+
+<section id="collection" class="band">
+  <div class="head">
+    <h2>আমাদের গয়না</h2>
+    <p>সব ছবি আমাদের হাতে থাকা গয়নার, প্যাকেটসহ তোলা। রঙের গোল চিহ্নে চাপলে সেই রঙের ছবি আসবে। <span id="pnote">দাম জানতে ইনবক্স করুন।</span></p>
+    <div id="filter" role="group" aria-label="ধরন বেছে নিন"></div>
+  </div>
+  <div id="grid"></div>
+</section>
+
+<section id="match">
+  <div class="saree" id="saree">
+    <div class="inner">
+      <div>
+        <h2>আজ কোন রঙের শাড়ি?</h2>
+        <p>রঙটা বেছে নিন, কোন গয়না মানাবে আমরা বলে দিচ্ছি।</p>
+        <div id="tones" role="group" aria-label="শাড়ির রঙ"></div>
+        <p id="why" aria-live="polite"></p>
+      </div>
+      <div id="picks"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band worn">
+  <div class="head">
+    <h2>পরলে যেমন লাগে</h2>
+    <p>ভিডিওগুলো AI দিয়ে বানানো, শুধু পরার ধারণা দেওয়ার জন্য। গয়নার আসল চেহারা উপরের ছবিতে দেখুন।</p>
+  </div>
+  <div id="clips"></div>
+</section>
+
+<section id="order" class="band">
+  <h2>অর্ডার করা যায় তিন ধাপে</h2>
+  <ol>
+    <li><h3>পছন্দ করুন</h3><p>গয়না আর রঙ বেছে “লিস্টে রাখুন” চাপুন। একসাথে কয়েকটা রাখা যায়।</p></li>
+    <li><h3>মেসেজ পাঠান</h3><p>লিস্ট থেকে মেসেঞ্জার খুলুন। কী কী চান, সেই লেখা আমরা তৈরি করে দিই।</p></li>
+    <li><h3>কথা বলে নিশ্চিত করুন</h3><p>দাম, ডেলিভারি চার্জ আর কবে পাবেন, সব জেনে তারপর অর্ডার দিন।</p></li>
+  </ol>
+  <p class="call">মেসেজ না করে কথা বলতে চাইলে কল করুন: <a class="tel" href="tel:+8801823275302">01823-275302</a></p>
+</section>
+
+<section class="band two" id="faq">
+  <div>
+    <h2>যা জানতে চান</h2>
+    <details open><summary>এগুলো কি সোনা বা রুপার?</summary><p>না, সবই ইমিটেশন গয়না। গোল্ডেন আর সিলভার বলতে রঙ বোঝানো হয়েছে।</p></details>
+    <details><summary>ছবির রঙ আর আসল রঙ কি এক?</summary><p>আলো আর ফোনের স্ক্রিনের কারণে একটু হালকা বা গাঢ় দেখাতে পারে। চাইলে ইনবক্সে বলুন, আরও ছবি পাঠাব।</p></details>
+    <details><summary>চুড়ির মাপ কীভাবে জানাব?</summary><p>আপনি যে মাপের চুড়ি পরেন, মেসেজে সেটা লিখুন। ওই মাপ আছে কি না দেখে জানাব।</p></details>
+    <details><summary>ডেলিভারি চার্জ কত?</summary><p>আপনার এলাকার নাম ইনবক্সে লিখুন। অর্ডার নিশ্চিত করার আগেই চার্জ আর সময় জানিয়ে দেব।</p></details>
+  </div>
+  <div class="care">
+    <h2>গয়না ভালো রাখতে</h2>
+    <ul>
+      <li>পারফিউম আর মেকআপের পরে, সবার শেষে পরুন।</li>
+      <li>গোসল বা হাত ধোয়ার আগে খুলে রাখুন।</li>
+      <li>খোলার পর শুকনো নরম কাপড়ে মুছে নিন।</li>
+      <li>প্রতিটা আলাদা প্যাকেটে রাখুন, ঘষা লাগবে না।</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <img src="img/icon.png" alt="" width="84" height="84" loading="lazy">
+    <div><h2>সাজমিতা</h2><p>আপনার সাজের বন্ধু</p></div>
+  </div>
+  <p class="where">ঢাকা, বাংলাদেশ<br><a class="tel" href="tel:+8801823275302">01823-275302</a></p>
+  <p class="btns"><a class="gold" href="https://m.me/sajmitabd" target="_blank" rel="noopener">মেসেঞ্জারে লিখুন</a><a class="line" href="https://www.facebook.com/sajmitabd" target="_blank" rel="noopener">ফেসবুক পেজ</a></p>
+</footer>
+
+<dialog id="list" aria-labelledby="lt">
+  <div class="top"><h2 id="lt">পছন্দের লিস্ট</h2><button class="x" data-close aria-label="বন্ধ করুন">&times;</button></div>
+  <div id="items"></div>
+  <div id="send">
+    <label for="msg">এই মেসেজটা যাবে</label>
+    <textarea id="msg" readonly rows="5"></textarea>
+    <a id="go" class="gold" target="_blank" rel="noopener" href="https://m.me/sajmitabd">মেসেজ কপি করে মেসেঞ্জার খুলুন</a>
+    <p id="ok" role="status">মেসেঞ্জারে লেখাটা না এলে পেস্ট করে পাঠিয়ে দিন।</p>
+    <p>অথবা কল করুন: <a class="tel" href="tel:+8801823275302">01823-275302</a></p>
+  </div>
+</dialog>
+
+<dialog id="zoom" aria-label="বড় ছবি"><button class="x" data-close aria-label="বন্ধ করুন">&times;</button><img id="big" alt=""></dialog>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
