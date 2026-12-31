@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>সাজমিতা</title>
-<meta name="claude:search" content="Sajmita, an online jewellery shop page in Bangla from Dhaka. Visitors browse necklace sets, crystal chokers and bangles in real photos, switch colours, match jewellery to a saree colour, build a wish list and send it to the shop on Messenger. Maroon, gold and cream, with large photographs.">
+<meta name="claude:search" content="Sajmita, an online jewellery shop page in Bangla and English from Dhaka. Visitors browse necklace sets, crystal chokers and bangles in real photos, switch colours, match jewellery to a saree colour, build a wish list and send it to the shop on Messenger. Maroon, gold and cream, with large photographs.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="হার, দুল, টিকলির কমপ্লিট সেট, ক্রিস্টাল চোকার আর চুড়ি। আসল ছবি দেখে পছন্দ করুন, মেসেঞ্জারে অর্ডার করুন। ঢাকা, বাংলাদেশ।">
 <meta name="theme-color" content="#4a122c">
@@ -14,37 +14,38 @@
 <meta property="og:image" content="https://javersifaz05-rgb.github.io/sajmita/img/share.jpg">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<a class="skip" href="#collection">সরাসরি গয়না দেখুন</a>
+<a class="skip" href="#collection" data-en="Skip to jewellery">সরাসরি গয়না দেখুন</a>
 
 <header>
-  <a class="logo" href="#top"><img src="img/icon.png" alt="" width="44" height="44"><span>সাজমিতা</span></a>
+  <a class="logo" href="#top"><img src="img/icon.png" alt="" width="44" height="44"><span data-en="Sajmita">সাজমিতা</span></a>
   <nav>
-    <a href="#collection">গয়না</a>
-    <a href="#match">শাড়ির সাথে মিলান</a>
-    <a href="#order">অর্ডার</a>
-    <a href="#faq">প্রশ্ন</a>
+    <a href="#collection" data-en="Jewellery">গয়না</a>
+    <a href="#match" data-en="Match a saree">শাড়ির সাথে মিলান</a>
+    <a href="#order" data-en="Order">অর্ডার</a>
+    <a href="#faq" data-en="Questions">প্রশ্ন</a>
   </nav>
-  <button id="open" class="gold">পছন্দের লিস্ট <b id="count">০</b></button>
+  <button id="lang" class="line">English</button>
+  <button id="open" class="gold"><span><span class="w" data-en="My">পছন্দের</span> <span data-en="list">লিস্ট</span></span> <b id="count">০</b></button>
 </header>
 
 <main id="top">
 <section class="hero">
   <div>
-    <h1>শাড়ি তো আছেই, বাকি সাজটা এখানে</h1>
-    <p>হার, দুল, টিকলি, চোকার আর চুড়ি। রঙ মিলিয়ে বেছে নিন, তারপর মেসেঞ্জারে জানিয়ে দিন কোনটা চাই।</p>
-    <p class="btns"><a class="gold" href="#collection">গয়না দেখুন</a><a class="line" href="#match">শাড়ির রঙ দিয়ে খুঁজুন</a></p>
-    <small>মডেলের ছবিটি AI দিয়ে বানানো। প্রতিটি গয়নার আসল ছবি নিচে আছে।</small>
+    <h1 data-en="You have the saree. Find the rest here">শাড়ি তো আছেই, বাকি সাজটা এখানে</h1>
+    <p data-en="Necklaces, earrings, tiklis, chokers and bangles. Pick your colours, then tell us on Messenger what you want.">হার, দুল, টিকলি, চোকার আর চুড়ি। রঙ মিলিয়ে বেছে নিন, তারপর মেসেঞ্জারে জানিয়ে দিন কোনটা চাই।</p>
+    <p class="btns"><a class="gold" href="#collection" data-en="See the jewellery">গয়না দেখুন</a><a class="line" href="#match" data-en="Search by saree colour">শাড়ির রঙ দিয়ে খুঁজুন</a></p>
+    <small data-en="The model photo is made with AI. Real photos of every piece are below.">মডেলের ছবিটি AI দিয়ে বানানো। প্রতিটি গয়নার আসল ছবি নিচে আছে।</small>
   </div>
   <picture><source media="(max-width:760px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="মেরুন শাড়ির সাথে লাল পাথরের সেট আর রঙিন চুড়ি পরা মডেল" width="1500" height="1876" fetchpriority="high"></picture>
 </section>
 
 <section id="collection" class="band">
   <div class="head">
-    <h2>আমাদের গয়না</h2>
-    <p>সব ছবি আমাদের হাতে থাকা গয়নার, প্যাকেটসহ তোলা। রঙের গোল চিহ্নে চাপলে সেই রঙের ছবি আসবে। <span id="pnote">দাম জানতে ইনবক্স করুন।</span></p>
+    <h2 data-en="Our jewellery">আমাদের গয়না</h2>
+    <p><span data-en="Every photo here is of the jewellery we have in hand. Tap a colour dot to change the colour, or tap a photo to see them all.">সব ছবি আমাদের হাতে থাকা গয়নার। রঙের গোল চিহ্নে চাপলে রঙ বদলাবে, ছবিতে চাপলে সব ছবি দেখা যাবে।</span> <span id="pnote" data-en="Message us for prices.">দাম জানতে ইনবক্স করুন।</span></p>
     <div id="filter" role="group" aria-label="ধরন বেছে নিন"></div>
   </div>
   <div id="grid"></div>
@@ -54,8 +55,8 @@
   <div class="saree" id="saree">
     <div class="inner">
       <div>
-        <h2>আজ কোন রঙের শাড়ি?</h2>
-        <p>রঙটা বেছে নিন, কোন গয়না মানাবে আমরা বলে দিচ্ছি।</p>
+        <h2 data-en="Which saree today?">আজ কোন রঙের শাড়ি?</h2>
+        <p data-en="Pick its colour and we will suggest what goes with it.">রঙটা বেছে নিন, কোন গয়না মানাবে আমরা বলে দিচ্ছি।</p>
         <div id="tones" role="group" aria-label="শাড়ির রঙ"></div>
         <p id="why" aria-live="polite"></p>
       </div>
@@ -66,37 +67,37 @@
 
 <section class="band worn">
   <div class="head">
-    <h2>পরলে যেমন লাগে</h2>
-    <p>ভিডিওগুলো AI দিয়ে বানানো, শুধু পরার ধারণা দেওয়ার জন্য। গয়নার আসল চেহারা উপরের ছবিতে দেখুন।</p>
+    <h2 data-en="How it looks when worn">পরলে যেমন লাগে</h2>
+    <p data-en="These clips are made with AI, only to give an idea of the look. See the photos above for the real pieces.">ভিডিওগুলো AI দিয়ে বানানো, শুধু পরার ধারণা দেওয়ার জন্য। গয়নার আসল চেহারা উপরের ছবিতে দেখুন।</p>
   </div>
   <div id="clips"></div>
 </section>
 
 <section id="order" class="band">
-  <h2>অর্ডার করা যায় তিন ধাপে</h2>
+  <h2 data-en="Order in three steps">অর্ডার করা যায় তিন ধাপে</h2>
   <ol>
-    <li><h3>পছন্দ করুন</h3><p>গয়না আর রঙ বেছে “লিস্টে রাখুন” চাপুন। একসাথে কয়েকটা রাখা যায়।</p></li>
-    <li><h3>মেসেজ পাঠান</h3><p>লিস্ট থেকে মেসেঞ্জার খুলুন। কী কী চান, সেই লেখা আমরা তৈরি করে দিই।</p></li>
-    <li><h3>কথা বলে নিশ্চিত করুন</h3><p>দাম, ডেলিভারি চার্জ আর কবে পাবেন, সব জেনে তারপর অর্ডার দিন।</p></li>
+    <li><h3 data-en="Choose">পছন্দ করুন</h3><p data-en="Pick a piece and colour, then press “Add to list”. You can add several.">গয়না আর রঙ বেছে “লিস্টে রাখুন” চাপুন। একসাথে কয়েকটা রাখা যায়।</p></li>
+    <li><h3 data-en="Send the message">মেসেজ পাঠান</h3><p data-en="Open Messenger from your list. The message with your choices is already written.">লিস্ট থেকে মেসেঞ্জার খুলুন। কী কী চান, সেই লেখা আমরা তৈরি করে দিই।</p></li>
+    <li><h3 data-en="Confirm with us">কথা বলে নিশ্চিত করুন</h3><p data-en="Get the price, delivery charge and delivery time first, then place the order.">দাম, ডেলিভারি চার্জ আর কবে পাবেন, সব জেনে তারপর অর্ডার দিন।</p></li>
   </ol>
-  <p class="call">মেসেজ না করে কথা বলতে চাইলে কল করুন: <a class="tel" href="tel:+8801823275302">01823-275302</a></p>
+  <p class="call"><span data-en="Prefer to talk? Call us:">মেসেজ না করে কথা বলতে চাইলে কল করুন:</span> <a class="tel" href="tel:+8801823275302">01823-275302</a></p>
 </section>
 
 <section class="band two" id="faq">
   <div>
-    <h2>যা জানতে চান</h2>
-    <details open><summary>এগুলো কি সোনা বা রুপার?</summary><p>না, সবই ইমিটেশন গয়না। গোল্ডেন আর সিলভার বলতে রঙ বোঝানো হয়েছে।</p></details>
-    <details><summary>ছবির রঙ আর আসল রঙ কি এক?</summary><p>আলো আর ফোনের স্ক্রিনের কারণে একটু হালকা বা গাঢ় দেখাতে পারে। চাইলে ইনবক্সে বলুন, আরও ছবি পাঠাব।</p></details>
-    <details><summary>চুড়ির মাপ কীভাবে জানাব?</summary><p>আপনি যে মাপের চুড়ি পরেন, মেসেজে সেটা লিখুন। ওই মাপ আছে কি না দেখে জানাব।</p></details>
-    <details><summary>ডেলিভারি চার্জ কত?</summary><p>আপনার এলাকার নাম ইনবক্সে লিখুন। অর্ডার নিশ্চিত করার আগেই চার্জ আর সময় জানিয়ে দেব।</p></details>
+    <h2 data-en="Good to know">যা জানতে চান</h2>
+    <details open><summary data-en="Is this real gold or silver?">এগুলো কি সোনা বা রুপার?</summary><p data-en="No, everything is imitation jewellery. Golden and silver describe the colour.">না, সবই ইমিটেশন গয়না। গোল্ডেন আর সিলভার বলতে রঙ বোঝানো হয়েছে।</p></details>
+    <details><summary data-en="Will the colour match the photo?">ছবির রঙ আর আসল রঙ কি এক?</summary><p data-en="It can look slightly lighter or darker because of lighting and your screen. Ask us and we will send more photos.">আলো আর ফোনের স্ক্রিনের কারণে একটু হালকা বা গাঢ় দেখাতে পারে। চাইলে ইনবক্সে বলুন, আরও ছবি পাঠাব।</p></details>
+    <details><summary data-en="How do I tell you my bangle size?">চুড়ির মাপ কীভাবে জানাব?</summary><p data-en="Write the size you usually wear in your message. We will check if we have it.">আপনি যে মাপের চুড়ি পরেন, মেসেজে সেটা লিখুন। ওই মাপ আছে কি না দেখে জানাব।</p></details>
+    <details><summary data-en="How much is delivery?">ডেলিভারি চার্জ কত?</summary><p data-en="Send us your area. We will tell you the charge and time before you confirm.">আপনার এলাকার নাম ইনবক্সে লিখুন। অর্ডার নিশ্চিত করার আগেই চার্জ আর সময় জানিয়ে দেব।</p></details>
   </div>
   <div class="care">
-    <h2>গয়না ভালো রাখতে</h2>
+    <h2 data-en="Looking after your jewellery">গয়না ভালো রাখতে</h2>
     <ul>
-      <li>পারফিউম আর মেকআপের পরে, সবার শেষে পরুন।</li>
-      <li>গোসল বা হাত ধোয়ার আগে খুলে রাখুন।</li>
-      <li>খোলার পর শুকনো নরম কাপড়ে মুছে নিন।</li>
-      <li>প্রতিটা আলাদা প্যাকেটে রাখুন, ঘষা লাগবে না।</li>
+      <li data-en="Put it on last, after perfume and make-up.">পারফিউম আর মেকআপের পরে, সবার শেষে পরুন।</li>
+      <li data-en="Take it off before a bath or washing your hands.">গোসল বা হাত ধোয়ার আগে খুলে রাখুন।</li>
+      <li data-en="Wipe it with a soft dry cloth after wearing.">খোলার পর শুকনো নরম কাপড়ে মুছে নিন।</li>
+      <li data-en="Keep each piece in its own pouch to avoid scratches.">প্রতিটা আলাদা প্যাকেটে রাখুন, ঘষা লাগবে না।</li>
     </ul>
   </div>
 </section>
@@ -105,27 +106,32 @@
 <footer>
   <div>
     <img src="img/icon.png" alt="" width="84" height="84" loading="lazy">
-    <div><h2>সাজমিতা</h2><p>আপনার সাজের বন্ধু</p></div>
+    <div><h2 data-en="Sajmita">সাজমিতা</h2><p data-en="Your friend in dressing up">আপনার সাজের বন্ধু</p></div>
   </div>
-  <p class="where">ঢাকা, বাংলাদেশ<br><a class="tel" href="tel:+8801823275302">01823-275302</a></p>
-  <p class="btns"><a class="gold" href="https://m.me/sajmitabd" target="_blank" rel="noopener">মেসেঞ্জারে লিখুন</a><a class="line" href="https://www.facebook.com/sajmitabd" target="_blank" rel="noopener">ফেসবুক পেজ</a></p>
+  <p class="where"><span data-en="Dhaka, Bangladesh">ঢাকা, বাংলাদেশ</span><br><a class="tel" href="tel:+8801823275302">01823-275302</a></p>
+  <p class="btns"><a class="gold" href="https://m.me/sajmitabd" target="_blank" rel="noopener" data-en="Write on Messenger">মেসেঞ্জারে লিখুন</a><a class="line" href="https://www.facebook.com/sajmitabd" target="_blank" rel="noopener" data-en="Facebook page">ফেসবুক পেজ</a></p>
 </footer>
 
 <dialog id="list" aria-labelledby="lt">
-  <div class="top"><h2 id="lt">পছন্দের লিস্ট</h2><button class="x" data-close aria-label="বন্ধ করুন">&times;</button></div>
+  <div class="top"><h2 id="lt" data-en="My list">পছন্দের লিস্ট</h2><button class="x" data-close aria-label="বন্ধ করুন">&times;</button></div>
   <div id="items"></div>
   <div id="send">
-    <label for="msg">এই মেসেজটা যাবে</label>
+    <p id="sum" hidden></p>
+    <label for="msg" data-en="This message will be sent">এই মেসেজটা যাবে</label>
     <textarea id="msg" readonly rows="5"></textarea>
-    <a id="go" class="gold" target="_blank" rel="noopener" href="https://m.me/sajmitabd">মেসেজ কপি করে মেসেঞ্জার খুলুন</a>
-    <p id="ok" role="status">মেসেঞ্জারে লেখাটা না এলে পেস্ট করে পাঠিয়ে দিন।</p>
-    <p>অথবা কল করুন: <a class="tel" href="tel:+8801823275302">01823-275302</a></p>
+    <a id="go" class="gold" target="_blank" rel="noopener" href="https://m.me/sajmitabd" data-en="Copy message and open Messenger">মেসেজ কপি করে মেসেঞ্জার খুলুন</a>
+    <p id="ok" role="status"></p>
+    <p><span data-en="Or call:">অথবা কল করুন:</span> <a class="tel" href="tel:+8801823275302">01823-275302</a></p>
   </div>
 </dialog>
 
-<dialog id="zoom" aria-label="বড় ছবি"><button class="x" data-close aria-label="বন্ধ করুন">&times;</button><img id="big" alt=""></dialog>
+<dialog id="zoom" aria-labelledby="zname">
+  <button class="x" data-close aria-label="বন্ধ করুন">&times;</button>
+  <div class="stage"><div id="reel"></div><button class="arr" data-step="-1" aria-label="&larr;">&lsaquo;</button><button class="arr next" data-step="1" aria-label="&rarr;">&rsaquo;</button></div>
+  <div class="info"><h2 id="zname"></h2><p id="zhas"></p><div id="thumbs"></div><div id="zbuy" class="buy"></div></div>
+</dialog>
 
-<script src="products.js"></script>
-<script src="app.js"></script>
+<script src="products.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
